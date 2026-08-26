@@ -1,1 +1,1 @@
-# -https-claude.ai-code-artifact-87da215a-0802-4145-9feb-ebabcc661526-
+*.frame.claudeusercontent.com
